@@ -14,7 +14,7 @@ local After = gcinfo()
 local Result = After - Before
 
 if Result > 50 then
-    print("metamethod hook (__namecall)
+    print("metamethod hook (__namecall)")
 end
 ```
 
